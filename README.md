@@ -1,11 +1,11 @@
-# @yandu/plugin-translate-deepl
+# yandu-plugin-translate-deepl
 
 Yandu plugin for DeepL Translate.
 
 ## Installation
 
 ```bash
-npm install @yandu/plugin-translate-deepl
+npm install yandu-plugin-translate-deepl
 ```
 
 ## Configuration
