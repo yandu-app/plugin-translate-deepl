@@ -1,5 +1,5 @@
 {
-  "name": "yandu-plugin-translate-deepl",
+  "name": "@yandu/plugin-translate-deepl",
   "version": "1.0.0",
   "description": "Yandu plugin: DeepL Translate",
   "type": "module",
